@@ -1,0 +1,20 @@
+# Places and models saved from a game (Save Instance writes these file types)
+/*.rbxl
+/*.rbxlx
+/*.rbxm
+/*.rbxmx
+
+# Build output
+/out.luau
+
+# Internal notes, not part of the project
+/reports/
+/tests/
+
+# Misc
+.DS_Store
+/sourcemap.json
+
+# The AI relay (mcp/): its token, and Python's caches
+/mcp/.token
+__pycache__/
